@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devu Kumar Veera Venkata Satyanarayana | Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+      }
+      body {
+        background-color: #f8f9fa;
+        color: #212529;
+        scroll-behavior: smooth;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        background-color: #ffffff;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1100px;
+        margin: auto;
+        padding: 1rem 2rem;
+      }
+      nav a {
+        text-decoration: none;
+        color: #212529;
+        margin-left: 2rem;
+        font-weight: 600;
+        transition: color 0.3s;
+      }
+      nav a:hover {
+        color: #0d6efd;
+      }
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 1rem;
+        background: linear-gradient(135deg, #0d6efd, #6610f2);
+        color: white;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 0.5rem;
+      }
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 1.5rem;
+      }
+      .btn {
+        background-color: #ffffff;
+        color: #0d6efd;
+        padding: 0.8rem 1.5rem;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+      .btn:hover {
+        background-color: #0d6efd;
+        color: #ffffff;
+      }
+      section {
+        padding: 5rem 2rem;
+        max-width: 1100px;
+        margin: auto;
+      }
+      h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        text-align: center;
+        color: #0d6efd;
+      }
+      .about,
+      .experience,
+      .projects,
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: center;
+      }
+      .card {
+        background-color: #ffffff;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        flex: 1 1 250px;
+        max-width: 350px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+      .card h3 {
+        margin-bottom: 1rem;
+        color: #212529;
+      }
+      .card p,
+      .card li {
+        color: #495057;
+        margin-bottom: 0.5rem;
+      }
+      .projects a {
+        display: inline-block;
+        margin-top: 0.5rem;
+        color: #0d6efd;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .projects a:hover {
+        text-decoration: underline;
+      }
+      .contact form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        max-width: 500px;
+        margin: auto;
+      }
+      .contact input,
+      .contact textarea {
+        padding: 0.8rem;
+        border: 1px solid #ced4da;
+        border-radius: 8px;
+        font-size: 1rem;
+      }
+      .contact button {
+        background-color: #0d6efd;
+        color: #ffffff;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .contact button:hover {
+        background-color: #6610f2;
+      }
+      footer {
+        text-align: center;
+        padding: 2rem;
+        background-color: #f1f3f5;
+        color: #495057;
+      }
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.2rem;
+        }
+        .hero p {
+          font-size: 1rem;
+        }
+        nav a {
+          margin-left: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div><strong>Devu Kumar</strong></div>
+        <div>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" id="hero">
+      <h1>Devu Kumar Veera Venkata Satyanarayana</h1>
+      <p>
+        Full Stack Developer | Passionate about Web Development & Cloud
+        Technologies
+      </p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <div class="card">
+          <h3>Education</h3>
+          <p>
+            <strong>Aditya College of Engineering</strong> — B.Tech in
+            Electronics and Communication Engineering (Expected June 2025) |
+            GPA: 7.88/10
+          </p>
+          <p>
+            <strong>Aditya Junior College</strong> — Intermediate Education |
+            76.6%
+          </p>
+          <p>
+            <strong>Bhashyam High School</strong> — Secondary Education | GPA:
+            9.3/10
+          </p>
+        </div>
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>Frontend: HTML, CSS, JavaScript, Bootstrap</li>
+            <li>Programming: Python</li>
+            <li>Cloud: Microsoft Azure</li>
+            <li>
+              Version Control & Deployment: GitHub, Netlify, Azure Static Web
+              Apps
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Professional Skills</h3>
+          <ul>
+            <li>Problem Solving & Analytical Thinking</li>
+            <li>Communication & Team Collaboration</li>
+            <li>Time Management & Task Prioritization</li>
+            <li>Languages: English, Telugu</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Online Shopping Application</h3>
+          <p>
+            Fully responsive e-commerce website using HTML, CSS, JavaScript with
+            product listing, cart management, sorting, and real-time updates.
+          </p>
+          <a href="#">Live Demo</a>
+        </div>
+        <div class="card">
+          <h3>Lottery Ticket Game Application</h3>
+          <p>
+            Interactive lottery web app generating 50 dynamic gift items using
+            DOM manipulation and event handling. Fully responsive.
+          </p>
+          <a href="#">Project Link</a>
+        </div>
+        <div class="card">
+          <h3>Developer Tracker</h3>
+          <p>
+            Cloud-based tracking application using Azure, HTML, CSS, Bootstrap
+            with CI/CD deployment pipelines and team collaboration.
+          </p>
+          <a href="#">GitHub Repo</a>
+        </div>
+        <div class="card">
+          <h3>Static Website Deployment</h3>
+          <p>
+            Automated build & deployment pipelines for static websites using
+            Azure DevOps and Git. Optimized performance and uptime.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Internships & Experience</h2>
+      <div class="experience">
+        <div class="card">
+          <h3>Azure Cloud Intern</h3>
+          <p>Technical Hub Pvt Ltd (Nov 2023 – Feb 2024)</p>
+          <p>
+            Worked with cloud data services including databases, storage,
+            networking, and Azure tools.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Frontend Developer Intern</h3>
+          <p>Hydro Tribe Pvt Ltd (May 2023 – Jun 2023)</p>
+          <p>
+            Designed and optimized responsive web interfaces using HTML, CSS,
+            Bootstrap. Mentored by experienced developers.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Python Programming — NXT Wave</li>
+            <li>SQL Fundamentals — NXT Wave</li>
+            <li>Microsoft Azure Fundamentals</li>
+            <li>Frontend Web Development — Hydro Tribe</li>
+            <li>NDG Linux Unhatched Certificate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact">
+        <form onsubmit="alert('Form submitted!'); return false;">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+        <p style="text-align: center; margin-top: 1rem">
+          📧 kumardevu6655@gmail.com | 📞 9390857763 <br />
+          🔗 <a href="#" target="_blank">LinkedIn</a> |
+          <a href="#" target="_blank">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Devu Kumar Veera Venkata Satyanarayana</p>
+    </footer>
+  </body>
+</html>
